@@ -9,14 +9,14 @@
     "success_rate": 0
   },
   "heartbeat": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-07T07:59:20Z",
     "total_runs": 26,
     "total_successes": 0,
     "total_failures": 26,
     "consecutive_failures": 26,
     "success_rate": 0,
-    "last_dispatch": "2026-12-07T07:55:39Z"
+    "last_dispatch": "2026-12-08T07:37:27Z"
   },
   "soul-builder": {
     "last_status": "failed",
